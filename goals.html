@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>내겜찾</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .goal-card h3 {
+      margin: 0 0 12px;
+      font-size: 20px;
+    }
+
+    .goal-card > p:last-child {
+      margin-top: auto;
+      margin-bottom: 0;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>내겜찾</h1>
+    <nav>
+      <a href="index.html">메인</a>
+      <a href="profile.html">본인 소개</a>
+      <a href="games.html">게임 추천</a>
+      <a href="goals.html"><strong>게임별 도전 목표</strong></a>
+      <a href="guide.html">입문 가이드</a>
+    </nav>
+  </header>
+  <hr>
+  <main>
+    <h2>게임별 도전 목표</h2>
+    <p>게임을 즐기면서 도전할 수 있는 목표입니다. 완료한 항목을 직접 체크해보세요.</p>
+    <p>각 목표는 이 홈페이지에서 제안하는 활동입니다. 체크한 내용은 별도로 저장되지 않습니다.</p>
+    <div class="goal-list">
+      <section class="goal-card">
+        <h3>1. Minecraft</h3>
+        <p>자원을 모으고 직접 만든 공간에서 건축과 생존을 즐겨보세요.</p>
+        <ul>
+          <li><label><input type="checkbox" name="minecraft" value="house"> 자원을 모아 나만의 집 만들기</label></li>
+          <li><label><input type="checkbox" name="minecraft" value="farm"> 작물을 기를 수 있는 작은 농장 만들기</label></li>
+          <li><label><input type="checkbox" name="minecraft" value="cave"> 앤더 드래곤잡기</label></li>
+        </ul>
+        <p><a href="games.html#minecraft">Minecraft 소개 보기</a></p>
+      </section>
+      <hr>
+      <section class="goal-card">
+        <h3>2. Monster Hunter Wilds</h3>
+        <p>무기 조작을 익히고 사냥으로 모은 소재를 활용해보세요.</p>
+        <ul>
+          <li><label><input type="checkbox" name="monsterhunter" value="practice"> 관심 있는 무기를 골라 기본 콤보 연습하기</label></li>
+          <li><label><input type="checkbox" name="monsterhunter" value="hunt"> 몬스터 사냥 10번 성공하기</label></li>
+          <li><label><input type="checkbox" name="monsterhunter" value="equipment"> 매인 스토리 다 보기</label></li>
+        </ul>
+        <p><a href="games.html#monsterhunter">Monster Hunter Wilds 소개 보기</a></p>
+      </section>
+      <hr>
+      <section class="goal-card">
+        <h3>3. Genshin Impact(원신)</h3>
+        <p>새로운 장소를 탐험하고 캐릭터의 원소 능력을 활용해보세요.</p>
+        <ul>
+          <li><label><input type="checkbox" name="genshin" value="explore"> 처음 가보는 장소를 탐험하고 보물상자 찾기</label></li>
+          <li><label><input type="checkbox" name="genshin" value="elements"> 서로 다른 원소의 스킬을 조합해 전투하기</label></li>
+          <li><label><input type="checkbox" name="genshin" value="quest"> 나선비경 4층 클리어</label></li>
+        </ul>
+        <p><a href="games.html#genshin">Genshin Impact(원신) 소개 보기</a></p>
+      </section>
+      <hr>
+      <section class="goal-card">
+        <h3>4. Limbus Company(림버스 컴퍼니)</h3>
+        <p>스킬의 효과와 합의 규칙을 익히며 전략적인 전투에 도전해보세요.</p>
+        <ul>
+          <li><label><input type="checkbox" name="limbus" value="skills"> 스킬의 효과를 확인하고 직접 골라 전투하기</label></li>
+          <li><label><input type="checkbox" name="limbus" value="clash"> 아군과 적의 스킬이 맞붙는 합에서 승리하기</label></li>
+          <li><label><input type="checkbox" name="limbus" value="story"> 거울던전 5층 클리어</label></li>
+        </ul>
+        <p><a href="games.html#limbus">림버스 컴퍼니 소개 보기</a></p>
+      </section>
+      <hr>
+      <section class="goal-card">
+        <h3>5. ELDEN RING(엘든 링)</h3>
+        <p>전투 방식을 익히고 탐험을 통해 새로운 장소와 적을 만나보세요.</p>
+        <ul>
+          <li><label><input type="checkbox" name="eldenring" value="practice"> 관심 있는 무기를 골라 공격과 회피 연습하기</label></li>
+          <li><label><input type="checkbox" name="eldenring" value="dungeon"> 필드에서 발견한 던전 탐험하기</label></li>
+          <li><label><input type="checkbox" name="eldenring" value="boss"> 멀기트 클리어</label></li>
+        </ul>
+        <p><a href="games.html#eldenring">엘든 링 소개 보기</a></p>
+      </section>
+      <hr>
+      <section class="goal-card">
+        <h3>6. Slay the Spire 2</h3>
+        <p>카드와 유물의 효과를 살펴보고 자신만의 조합으로 첨탑에 도전해보세요.</p>
+        <ul>
+          <li><label><input type="checkbox" name="slay2" value="cards"> 카드의 효과를 확인하면서 전투 한 번 완료하기</label></li>
+          <li><label><input type="checkbox" name="slay2" value="relics"> 카드와 유물의 효과를 함께 활용해보기</label></li>
+          <li><label><input type="checkbox" name="slay2" value="boss"> 보스 전투에서 한 번 승리하기</label></li>
+        </ul>
+        <p><a href="games.html#slay2">Slay the Spire 2 소개 보기</a></p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
